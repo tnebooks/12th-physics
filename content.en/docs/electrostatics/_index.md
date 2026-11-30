@@ -1,6 +1,9 @@
 ---
 title: Electrostatics
 weight: 1
+tags:
+    - mid-term-1
+    - quarterly
 references:
     links:
         - "[Coulomb's Law](https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law_all.html) — Simulation demonstrating Coulomb's Law and electrostatic force between charges."
