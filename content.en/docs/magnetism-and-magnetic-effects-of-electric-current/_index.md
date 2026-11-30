@@ -1,5 +1,8 @@
 ---
 title: 'Magnetism and magnetic effects of electric current'
+tags:
+    - mid-term-1
+    - quarterly
 references:
     videos:
       - custom:

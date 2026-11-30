@@ -3,6 +3,9 @@ title: 'Wave Optics'
 categories:
     - wave-optics
 weight: 7
+tags:
+    - mid-term-2
+    - quarterly
 summary: "This unit explains the wave nature of light through phenomena such as interference, diffraction, and polarization. It covers Huygens' principle and demonstrates how wave optics provides a deeper understanding of the behavior of light."
 references:
     videos:

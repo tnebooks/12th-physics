@@ -1,5 +1,8 @@
 ---
 title: 'Current Electricity'
+tags:
+    - mid-term-1
+    - quarterly
 references:
     videos:
         - custom:
