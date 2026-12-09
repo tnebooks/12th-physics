@@ -1,6 +1,9 @@
 ---
 title: 'நிலை மின்னியல்'
 weight: 1
+tags:
+    - mid-term-1
+    - quarterly
 references:
     videos:
       - custom:

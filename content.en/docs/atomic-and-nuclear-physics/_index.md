@@ -1,5 +1,7 @@
 ---
 title: 'Atomic and Nuclear Physics'
+tags:
+    - mid-term-2
 references:
     videos:
       - custom:

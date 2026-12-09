@@ -1,5 +1,7 @@
 ---
 title: 'Ray Optics'
+tags:
+    - quarterly
 references:
     videos:
       - custom:
