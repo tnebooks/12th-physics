@@ -1,18 +1,37 @@
 ---
-title: 'இயற்பியலில் சமீபத்திய முன்னேற்றங்கள்'
-references:
-    links:
-        - "[குவாண்டம் சுரங்க விளைவு](https://phet.colorado.edu/sims/html/quantum-tunneling/latest/quantum-tunneling_all.html) — Quantum wave packet penetration and tunneling relevant to nanotechnology."
-        - "[ஒளியியல் இடுக்கி](https://phet.colorado.edu/sims/html/optical-tweezers/latest/optical-tweezers_all.html) — Application of laser radiation pressure in nanosciences and biophysics."
-        - "[எளிய எம்.ஆர்.ஐ](https://phet.colorado.edu/sims/html/mri/latest/mri_all.html) — Application of nuclear magnetic resonance principles in medical imaging."
-        - "[ஈர்ப்பும் சுற்றுப்பாதைகளும்](https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html) — Gravitational dynamics and orbital mechanics for satellite applications."
-        - "[எனது சூரிய குடும்பம்](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html) — Multi-body orbital mechanics and astrophysics simulation."
-        - "[பருப்பொருளின் நிலைகள்: அடிப்படைகள்](https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html) — Microscopic phase transitions and thermal state changes in modern materials."
-
+title: "இயற்பியலில் சமீபத்திய முன்னேற்றங்கள்"
 categories:
-    - recent-developments-in-physics
+  - recent-developments-in-physics
 weight: 11
-summary: "இந்த அலகு அறிவியல், பொறியியல் மற்றும் தொழில்நுட்ப வளர்ச்சியில் இயற்பியலின் முக்கியத்துவத்தை எடுத்துக்காட்டுகிறது. இது நானோ தொழில்நுட்பம், ரோபோடிக்ஸ் மற்றும் மருத்துவ பயன்பாடுகள் போன்ற நவீன துறைகளுக்கான அடிப்படையாக இயற்பியல் விளங்குகிறது என்பதை வலியுறுத்துகிறது."
+summary: "அறிவியல் மற்றும் தொழில்நுட்பத்தின் அடித்தளமாக இயற்பியல், நானோ அறிவியல் மற்றும் நானோ தொழில்நுட்பம் (நானோ துகள்கள், தயாரிப்பு, பயன்பாடுகள் மற்றும் சாத்தியமான தீங்குகள்), எந்திரனியல் (கூறுகள், வகைகள், பொருள்கள் மற்றும் பயன்பாடுகள்), மருத்துவ நோயறிதல் மற்றும் சிகிச்சையில் இயற்பியல் (X-கதிர், மீயொலி, CT, MRI), துகள் இயற்பியல் மற்றும் பிரபஞ்சவியல் ஆகியவற்றை உள்ளடக்கியது."
+references:
+  videos:
+    - youtube: IkYimZBzguw
+    - youtube: uNfUAJBuZ0s
+    - youtube: 1CGzk-nV06g
+    - youtube: XYcw8nV_GTs
+  links:
+    - "[குவாண்டம் சுரங்க விளைவு](https://phet.colorado.edu/sims/html/quantum-tunneling/latest/quantum-tunneling_all.html) — Quantum wave packet penetration and tunneling relevant to nanotechnology."
+    - "[ஒளியியல் இடுக்கி](https://phet.colorado.edu/sims/html/optical-tweezers/latest/optical-tweezers_all.html) — Application of laser radiation pressure in nanosciences and biophysics."
+    - "[எளிய எம்.ஆர்.ஐ](https://phet.colorado.edu/sims/html/mri/latest/mri_all.html) — Application of nuclear magnetic resonance principles in medical imaging."
+    - "[ஈர்ப்பும் சுற்றுப்பாதைகளும்](https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html) — Gravitational dynamics and orbital mechanics for satellite applications."
+    - "[எனது சூரிய குடும்பம்](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html) — Multi-body orbital mechanics and astrophysics simulation."
+    - "[பருப்பொருளின் நிலைகள்: அடிப்படைகள்](https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html) — Microscopic phase transitions and thermal state changes in modern materials."
+  books:
+    - b1:
+        title: "University Physics Volume 3 — Chapters 9 & 11: Condensed Matter, Particle Physics, and Cosmology"
+        authors:
+          - "Samuel J. Ling"
+          - "Jeff Sanny"
+          - "William Moebs"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/university-physics-volume-3/pages/11-introduction"
+    - b2:
+        title: "Nano: The Essentials — Understanding Nanoscience and Nanotechnology"
+        authors:
+          - "T. Pradeep"
+        publisher: "McGraw Hill Education"
+        url: "https://www.amazon.in/s?k=Nano+The+Essentials+T+Pradeep"
 ---
 
 
