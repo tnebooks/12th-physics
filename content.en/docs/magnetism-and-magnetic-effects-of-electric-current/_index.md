@@ -1,150 +1,175 @@
 ---
-title: 'Magnetism and magnetic effects of electric current'
-references:
-    videos:
-      - custom:
-          title: "Magnetising Field And Intensity Of Magnetisation"
-          desc: "Magnetising Field And Intensity Of Magnetisation"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc9d2a20-4087-11f0-ba16-1f8e3b640c6c.mp4"
-      - custom:
-          title: "Magnetic Field"
-          desc: "Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad46a440-1ccf-11ee-84ac-5b02b7a4eb76.mp4"
-      - custom:
-          title: "Electrostatic Potential And Potential Energy"
-          desc: "Electrostatic Potential And Potential Energy"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e972a4c0-4791-11f0-b7fd-f7f2f58390cb.mp4"
-      - custom:
-          title: "Magnetic Field At A Point Along The Axial Line Of The Magnetic Dipole (Bar Magnet)"
-          desc: "Magnetic Field At A Point Along The Axial Line Of The Magnetic Dipole (Bar Magnet)"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d575f400-2431-11f0-ad75-d300bc115658.mp4"
-      - custom:
-          title: "Magnetic Field At A Point Along The Equatorial Line Due To A Magnetic Dipole (Bar Magnet)       Magnetic Field At A Point Along The Equatorial Line,components Of Magnetic Field"
-          desc: "Magnetic Field At A Point Along The Equatorial Line Due To A Magnetic Dipole (Bar Magnet)       Magnetic Field At A Point Along The Equatorial Line,components Of Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a02fd740-25ba-11f0-ad05-ebf5f0d59dde.mp4"
-      - custom:
-          title: "Torque Acting On A Bar Magnet In Uniform Magnetic Field"
-          desc: "Torque Acting On A Bar Magnet In Uniform Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab0d4c50-2bf6-11f0-90aa-b50b1f6ee8e0.mp4"
-      - custom:
-          title: "A Bar Magnet (Magnetic Dipole) In A Uniform Magnetic Field"
-          desc: "A Bar Magnet (Magnetic Dipole) In A Uniform Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e59d800-2bf8-11f0-90aa-b50b1f6ee8e0.mp4"
-      - custom:
-          title: "Diamagnetic Materials And Its  Properties"
-          desc: "Diamagnetic Materials And Its  Properties"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/781ea900-58a8-11ef-8ba7-3f3278a9b969.mp4"
-      - custom:
-          title: "Saturated  Magnetization,remanence And Residual Magnetism"
-          desc: "Saturated  Magnetization,remanence And Residual Magnetism"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35da5b50-4e69-11ef-861e-25bf423ac6e7.mp4"
-      - custom:
-          title: "Magnetic Field Around A Straight Current-carrying Conductor"
-          desc: "Magnetic Field Around A Straight Current-carrying Conductor"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4956a030-1bf7-11ee-9871-b58d5cf4be07.mp4"
-      - custom:
-          title: "Right Hand Thumb Rule"
-          desc: "Right Hand Thumb Rule"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b3727c0-f0c1-11ed-87e2-e13a4750c2bf.mp4"
-      - custom:
-          title: "Definition Andexplanation Of Biot- Savart Law"
-          desc: "Definition Andexplanation Of Biot- Savart Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d4f0350-2d69-11ef-a4c6-070d835891a0.mp4"
-      - custom:
-          title: "Definition Andexplanation Of Biot- Savart Law"
-          desc: "Definition Andexplanation Of Biot- Savart Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ffb72f00-4830-11ef-bb60-35bcb6914b27.mp4"
-      - custom:
-          title: "Definition Andexplanation Of Biot- Savart Law"
-          desc: "Definition Andexplanation Of Biot- Savart Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c10d81e0-4831-11ef-bf07-b59825244ed4.mp4"
-      - custom:
-          title: "Current Loop As A Magnetic Dipole"
-          desc: "Current Loop As A Magnetic Dipole"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bb5f100-4e57-11ef-b6d7-af437be2df02.mp4"
-      - custom:
-          title: "Magnetic Dipole Moment Of Revolving Electron"
-          desc: "Magnetic Dipole Moment Of Revolving Electron"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5971bf10-4e58-11ef-9211-0546f82752bd.mp4"
-      - custom:
-          title: "Ampère’s Circuital Law"
-          desc: "Ampère’s Circuital Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5f7a8ee0-39eb-11ef-ae24-434f1459030b.mp4"
-      - custom:
-          title: "Ampère’s Circuital Law"
-          desc: "Ampère’s Circuital Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d744040-3d0e-11ef-8629-e90c13c2209d.mp4"
-      - custom:
-          title: "Ampère’s Circuital Law"
-          desc: "Ampère’s Circuital Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96abde00-4e54-11ef-aaa3-39d1bc3e9c84.mp4"
-      - custom:
-          title: "Ampère’s Circuital Law"
-          desc: "Ampère’s Circuital Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58f1e810-4e55-11ef-9a66-a9204e94d6be.mp4"
-      - custom:
-          title: "Magnetic Field Due To Thecurrent Carrying Wire Of Infinitelength Using Ampère’s Law"
-          desc: "Magnetic Field Due To Thecurrent Carrying Wire Of Infinitelength Using Ampère’s Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31552200-3eaa-11ef-be6e-6d97a1fe3f4a.mp4"
-      - custom:
-          title: "Magnetic Field Due To Along Current Carrying Solenoid"
-          desc: "Magnetic Field Due To Along Current Carrying Solenoid"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40531058-f8a2-44d9-ad82-8cef7614a2ca.mp4"
-      - custom:
-          title: "Equation For Magnetic Field Due To Along Current Carrying Solenoid"
-          desc: "Equation For Magnetic Field Due To Along Current Carrying Solenoid"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/842a2b06-a43f-4004-afd5-499825e9a773.mp4"
-      - custom:
-          title: "Force On A Moving Charge In A Magnetic Field"
-          desc: "Force On A Moving Charge In A Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3f98c2b51a3d4c5d8d3d759c66587bfb.mp4"
-      - custom:
-          title: "Motion Of A Charged Particle In A Uniform Magnetic Field"
-          desc: "Motion Of A Charged Particle In A Uniform Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51047720-8773-11ee-89c0-2946326e90a8.mp4"
-      - custom:
-          title: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
-          desc: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c50363e0-9a7c-11ee-ba75-fbbf5498c6ca.mp4"
-      - custom:
-          title: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
-          desc: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d3b07be0-ae1c-11ee-82de-192381da433c.mp4"
-      - custom:
-          title: "Force On A Current Carrying Conductor Placed In A Magnetic Field"
-          desc: "Force On A Current Carrying Conductor Placed In A Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67983d70-4fda-11ef-8285-c149eb35e1a8.mp4"
-      - custom:
-          title: "Force Between Two Long Parallel Current Carrying Conductors"
-          desc: "Force Between Two Long Parallel Current Carrying Conductors"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee232790-4c3e-11f0-acce-4bb5b0624263.mp4"
-      - custom:
-          title: "Torque On A Current Loop Placed In A Magnetic Field"
-          desc: "Torque On A Current Loop Placed In A Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b49d12a0-39fc-11f0-987d-2535019e70ba.mp4"
-      - custom:
-          title: "Equation For Torque On A Current Loop Placed In A Magnetic Field"
-          desc: "Equation For Torque On A Current Loop Placed In A Magnetic Field"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/78c27920-39ff-11f0-987d-2535019e70ba.mp4"
-      - custom:
-          title: "Conversion Of Galvanometer Into Ammeter"
-          desc: "Conversion Of Galvanometer Into Ammeter"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c18deb0-3f79-11f0-a7ba-87c7b27642a9.mp4"
-      - custom:
-          title: "Conversion Of Galvanometer Into  Voltmeter"
-          desc: "Conversion Of Galvanometer Into  Voltmeter"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7315b770-525b-11f0-8fb2-6d919ffbfcfc.mp4"
-    links:
-        - "[Magnet and Compass](https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass_all.html) — Visualizing magnetic dipole field lines and interactions with a magnetic needle."
-        - "[Magnets and Electromagnets](https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_all.html) — Studying magnetic fields generated by permanent bar magnets and current-carrying coils."
-        - "[Faraday's Electromagnetic Lab](https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html) — Comprehensive lab for magnetic field measurement and Lorentz force principles."
-        - "[Faraday's Law](https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_all.html) — Investigating magnetic flux changes and induced magnetic fields."
-        - "[Generator](https://phet.colorado.edu/sims/html/generator/latest/generator_all.html) — Modeling magnetic torque and rotational mechanics in magnetic fields."
-        - "[Charges and Fields](https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html) — Understanding fundamental field sources and vector superpositions."
+title: "Magnetism and magnetic effects of electric current"
 categories:
-    - magnetism-and-magnetic-effects-of-electric-current
+  - magnetism-and-magnetic-effects-of-electric-current
 weight: 3
-summary: "This unit introduces the fundamentals of magnetism, starting with the Earth’s magnetic field, magnetic elements, and basic properties of magnets. It explains concepts like magnetic dipoles, fields produced by dipoles, and laws such as Coulomb’s inverse square law of magnetism and Biot–Savart law."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "Covers Earth's magnetism, magnetic dipoles, Coulomb's inverse square law of magnetism, classification of magnetic materials and hysteresis, Oersted's experiment, Biot-Savart law, Ampere's circuital law, solenoids, toroids, Lorentz force, cyclotron, torque on current loops, and the moving coil galvanometer."
+references:
+  videos:
+    - custom:
+        title: "Magnetising Field And Intensity Of Magnetisation"
+        desc: "Magnetising Field And Intensity Of Magnetisation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc9d2a20-4087-11f0-ba16-1f8e3b640c6c.mp4"
+    - custom:
+        title: "Magnetic Field"
+        desc: "Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad46a440-1ccf-11ee-84ac-5b02b7a4eb76.mp4"
+    - custom:
+        title: "Electrostatic Potential And Potential Energy"
+        desc: "Electrostatic Potential And Potential Energy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e972a4c0-4791-11f0-b7fd-f7f2f58390cb.mp4"
+    - custom:
+        title: "Magnetic Field At A Point Along The Axial Line Of The Magnetic Dipole (Bar Magnet)"
+        desc: "Magnetic Field At A Point Along The Axial Line Of The Magnetic Dipole (Bar Magnet)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d575f400-2431-11f0-ad75-d300bc115658.mp4"
+    - custom:
+        title: "Magnetic Field At A Point Along The Equatorial Line Due To A Magnetic Dipole (Bar Magnet)       Magnetic Field At A Point Along The Equatorial Line,components Of Magnetic Field"
+        desc: "Magnetic Field At A Point Along The Equatorial Line Due To A Magnetic Dipole (Bar Magnet)       Magnetic Field At A Point Along The Equatorial Line,components Of Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a02fd740-25ba-11f0-ad05-ebf5f0d59dde.mp4"
+    - custom:
+        title: "Torque Acting On A Bar Magnet In Uniform Magnetic Field"
+        desc: "Torque Acting On A Bar Magnet In Uniform Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab0d4c50-2bf6-11f0-90aa-b50b1f6ee8e0.mp4"
+    - custom:
+        title: "A Bar Magnet (Magnetic Dipole) In A Uniform Magnetic Field"
+        desc: "A Bar Magnet (Magnetic Dipole) In A Uniform Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e59d800-2bf8-11f0-90aa-b50b1f6ee8e0.mp4"
+    - custom:
+        title: "Diamagnetic Materials And Its  Properties"
+        desc: "Diamagnetic Materials And Its  Properties"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/781ea900-58a8-11ef-8ba7-3f3278a9b969.mp4"
+    - custom:
+        title: "Saturated  Magnetization,remanence And Residual Magnetism"
+        desc: "Saturated  Magnetization,remanence And Residual Magnetism"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35da5b50-4e69-11ef-861e-25bf423ac6e7.mp4"
+    - custom:
+        title: "Magnetic Field Around A Straight Current-carrying Conductor"
+        desc: "Magnetic Field Around A Straight Current-carrying Conductor"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4956a030-1bf7-11ee-9871-b58d5cf4be07.mp4"
+    - custom:
+        title: "Right Hand Thumb Rule"
+        desc: "Right Hand Thumb Rule"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b3727c0-f0c1-11ed-87e2-e13a4750c2bf.mp4"
+    - custom:
+        title: "Definition Andexplanation Of Biot- Savart Law"
+        desc: "Definition Andexplanation Of Biot- Savart Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d4f0350-2d69-11ef-a4c6-070d835891a0.mp4"
+    - custom:
+        title: "Definition Andexplanation Of Biot- Savart Law"
+        desc: "Definition Andexplanation Of Biot- Savart Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ffb72f00-4830-11ef-bb60-35bcb6914b27.mp4"
+    - custom:
+        title: "Definition Andexplanation Of Biot- Savart Law"
+        desc: "Definition Andexplanation Of Biot- Savart Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c10d81e0-4831-11ef-bf07-b59825244ed4.mp4"
+    - custom:
+        title: "Current Loop As A Magnetic Dipole"
+        desc: "Current Loop As A Magnetic Dipole"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bb5f100-4e57-11ef-b6d7-af437be2df02.mp4"
+    - custom:
+        title: "Magnetic Dipole Moment Of Revolving Electron"
+        desc: "Magnetic Dipole Moment Of Revolving Electron"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5971bf10-4e58-11ef-9211-0546f82752bd.mp4"
+    - custom:
+        title: "Ampère’s Circuital Law"
+        desc: "Ampère’s Circuital Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5f7a8ee0-39eb-11ef-ae24-434f1459030b.mp4"
+    - custom:
+        title: "Ampère’s Circuital Law"
+        desc: "Ampère’s Circuital Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d744040-3d0e-11ef-8629-e90c13c2209d.mp4"
+    - custom:
+        title: "Ampère’s Circuital Law"
+        desc: "Ampère’s Circuital Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96abde00-4e54-11ef-aaa3-39d1bc3e9c84.mp4"
+    - custom:
+        title: "Ampère’s Circuital Law"
+        desc: "Ampère’s Circuital Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58f1e810-4e55-11ef-9a66-a9204e94d6be.mp4"
+    - custom:
+        title: "Magnetic Field Due To Thecurrent Carrying Wire Of Infinitelength Using Ampère’s Law"
+        desc: "Magnetic Field Due To Thecurrent Carrying Wire Of Infinitelength Using Ampère’s Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31552200-3eaa-11ef-be6e-6d97a1fe3f4a.mp4"
+    - custom:
+        title: "Magnetic Field Due To Along Current Carrying Solenoid"
+        desc: "Magnetic Field Due To Along Current Carrying Solenoid"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40531058-f8a2-44d9-ad82-8cef7614a2ca.mp4"
+    - custom:
+        title: "Equation For Magnetic Field Due To Along Current Carrying Solenoid"
+        desc: "Equation For Magnetic Field Due To Along Current Carrying Solenoid"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/842a2b06-a43f-4004-afd5-499825e9a773.mp4"
+    - custom:
+        title: "Force On A Moving Charge In A Magnetic Field"
+        desc: "Force On A Moving Charge In A Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3f98c2b51a3d4c5d8d3d759c66587bfb.mp4"
+    - custom:
+        title: "Motion Of A Charged Particle In A Uniform Magnetic Field"
+        desc: "Motion Of A Charged Particle In A Uniform Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51047720-8773-11ee-89c0-2946326e90a8.mp4"
+    - custom:
+        title: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
+        desc: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c50363e0-9a7c-11ee-ba75-fbbf5498c6ca.mp4"
+    - custom:
+        title: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
+        desc: "Motion Of A Charged Particle In A Uniform Magnetic Field - Equation For Angular Frequency"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d3b07be0-ae1c-11ee-82de-192381da433c.mp4"
+    - custom:
+        title: "Force On A Current Carrying Conductor Placed In A Magnetic Field"
+        desc: "Force On A Current Carrying Conductor Placed In A Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67983d70-4fda-11ef-8285-c149eb35e1a8.mp4"
+    - custom:
+        title: "Force Between Two Long Parallel Current Carrying Conductors"
+        desc: "Force Between Two Long Parallel Current Carrying Conductors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee232790-4c3e-11f0-acce-4bb5b0624263.mp4"
+    - custom:
+        title: "Torque On A Current Loop Placed In A Magnetic Field"
+        desc: "Torque On A Current Loop Placed In A Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b49d12a0-39fc-11f0-987d-2535019e70ba.mp4"
+    - custom:
+        title: "Equation For Torque On A Current Loop Placed In A Magnetic Field"
+        desc: "Equation For Torque On A Current Loop Placed In A Magnetic Field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/78c27920-39ff-11f0-987d-2535019e70ba.mp4"
+    - custom:
+        title: "Conversion Of Galvanometer Into Ammeter"
+        desc: "Conversion Of Galvanometer Into Ammeter"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c18deb0-3f79-11f0-a7ba-87c7b27642a9.mp4"
+    - custom:
+        title: "Conversion Of Galvanometer Into  Voltmeter"
+        desc: "Conversion Of Galvanometer Into  Voltmeter"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7315b770-525b-11f0-8fb2-6d919ffbfcfc.mp4"
+    - youtube: I8X1EpH_VQY
+    - youtube: lLQQjwuqdeg
+    - youtube: 3WJV9lkViN4
+    - youtube: EZ4qUCY0Tg4
+  links:
+    - "[Magnet and Compass](https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass_all.html) — Visualizing magnetic dipole field lines and interactions with a magnetic needle."
+    - "[Magnets and Electromagnets](https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_all.html) — Studying magnetic fields generated by permanent bar magnets and current-carrying coils."
+    - "[Faraday's Electromagnetic Lab](https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html) — Comprehensive lab for magnetic field measurement and Lorentz force principles."
+    - "[Faraday's Law](https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_all.html) — Investigating magnetic flux changes and induced magnetic fields."
+    - "[Generator](https://phet.colorado.edu/sims/html/generator/latest/generator_all.html) — Modeling magnetic torque and rotational mechanics in magnetic fields."
+    - "[Charges and Fields](https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html) — Understanding fundamental field sources and vector superpositions."
+  books:
+    - b1:
+        title: "University Physics Volume 2 — Chapters 11–12: Magnetic Forces, Fields, and Sources of Magnetic Fields"
+        authors:
+          - "Samuel J. Ling"
+          - "Jeff Sanny"
+          - "William Moebs"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/university-physics-volume-2/pages/11-introduction"
+    - b2:
+        title: "Fundamentals of Physics"
+        authors:
+          - "David Halliday"
+          - "Robert Resnick"
+          - "Jearl Walker"
+        publisher: "Wiley"
+        edition: "10th Edition"
+        url: "https://www.amazon.in/s?k=Fundamentals+of+Physics+Halliday+Resnick+Walker+10th+Edition"
 ---
 
 # 3. MAGNETISM AND MAGNETIC EFFECTS OF ELECTRIC CURRENT
@@ -2477,126 +2502,6 @@ $$R_h = (n - 1)R_g$$
 - **Voltmeter**: Converts galvanometer by connecting high resistance in series.
 - **Ideal voltmeter**: Infinite resistance.
 
-# I Multiple choice questions
-
-1. The magnetic field at the centre O of the following current loop is
-
-   ![](qns-1.png)
-
-   (a) \(\frac{\mu I}{4r} \otimes\)  
-   (b) \(\frac{\mu I}{4r} \odot\)  
-   (c) \(\frac{\mu I}{2r} \otimes\)  
-   (d) \(\frac{\mu I}{2r} \odot\)  
-
-2. An electron moves in a straight line inside a charged parallel plate capacitor of uniform charge density \(\sigma\). The time taken by the electron to cross the parallel plate capacitor undeflected when the plates of the capacitor are kept under constant magnetic field of induction (\(\vec{B}\)) is
-
-  ![](qns-2.png)
-
-   (a) \(\varepsilon_e \frac{eIB}{\sigma}\)  
-   (b) \(\varepsilon_e \frac{IB}{\sigma l}\)  
-   (c) \(\varepsilon_e \frac{IB}{e\sigma}\)  
-   (d) \(\varepsilon_e \frac{IB}{\sigma}\)  
-
-3. A particle having mass \(m\) and charge \(q\) accelerated through a potential difference \(V\). Find the force experienced when it is kept under perpendicular
-
-(a) \( \sqrt{\frac{2q^3 BV}{m}} \)
-(b) \( \sqrt{\frac{q^3 BV}{2m}} \)  
-(c) \( \sqrt{\frac{2q^3 BV}{m}} \)  
-(d) \( \sqrt{\frac{2q^3 BV}{m^3}} \)  
-
-4. A circular coil of radius 5 cm and 50 turns carries a current of 3 ampere. The magnetic dipole moment of the coil is nearly  
-(a) 1.0 A m\(^2\)  
-(b) 1.2 A m\(^2\)  
-(c) 0.5 A m\(^2\)  
-(d) 0.8 A m\(^2\)  
-
-5. A thin insulated wire forms a plane spiral of \(N = 100\) tight turns carrying a current \(I = 8\) mA (milli ampere). The radii of inside and outside turns are \(a = 50\) mm and \(b = 100\) mm respectively. The magnetic induction at the centre of the spiral is  
-(a) 5 µT  
-(b) 7 µT  
-(c) 8 µT  
-(d) 10 µT  
-
-6. Three wires of equal lengths are bent in the form of loops. One of the loops is circle, another is a semi-circle and the third one is a square. They are placed in a uniform magnetic field and same electric current is passed through them. Which of the following loop configuration will experience greater torque?  
-(a) Circle  
-(b) Semi-circle  
-(c) Square  
-(d) All of them  
-
-7. Two identical coils, each with \(N\) turns and radius \(R\) are placed coaxially at a distance \(R\) as shown in the figure. If \(I\) is the current passing through the loops in the same direction, then the magnetic field at a point P at a distance of \( R/2 \) from the centre of each coil is  
-![](qns-7.png)
-(a)\(\frac{8N\mu_0 I}{\sqrt{5}R}\)  
-(b)\(\frac{8N\mu_0 I}{5^{3/2}R}\)  
-(c)\(\frac{8N\mu_0 I}{5R}\)
-(d)\(\frac{4N\mu_0 I}{\sqrt{5}R}\) 
-
-8. A wire of length \( l \) carrying a  
-current \( I \) along the Y direction is  
-kept in a magnetic field given by  
-\[\vec{B} = \frac{\beta}{\sqrt{3}}(\hat{i} + \hat{j} + \hat{k})T.\]  
-The magnitude of  
-Lorentz force acting on the wire is  
-
-(a)\(\sqrt{\frac{2}{3}}\beta Il\)  
-(b)\(\sqrt{\frac{1}{3}}\beta Il\)
-(c)\(\sqrt{2}\beta Il\)
-(d)\(\sqrt{\frac{1}{2}}\beta Il\)
-
-9. A bar magnet of length \( l \) and magnetic  
-moment \( p_m \) is bent in the form of an arc  
-as shown in figure. The new magnetic  
-dipole moment will be  
-![](qns-9.png)
-(NEET 2013)
-(a) \( p_m \)  
-(b) \( \frac{3}{\pi} p_m \)  
-(c) \( \frac{2}{\pi} p_m \)  
-(d) \( \frac{1}{2} p_m \)  
-
-10. A non-conducting charged ring carrying a charge of \( q \), mass \( m \) and radius \( r \) is rotated about its axis with constant angular speed \( \omega \). Find the ratio of its magnetic moment with angular momentum is  
-
-(a) \( \frac{q}{m} \)  
-(b) \( \frac{2q}{m} \)  
-(c) \( \frac{q}{2m} \)  
-(d) \( \frac{q}{4m} \)  
-
-11. The BH curve for a ferromagnetic material is shown in the figure. The material is placed inside a long solenoid which contains 1000 turns/cm. The current that should be passed in the solenoid to demagnetize the ferromagnet completely is  
-![](qns-11.png)
-(a) 1.00 mA  
-(b) 1.25 mA  
-(c) 1.50 mA  
-(d) 1.75 mA
-
-12. Two short bar magnets have magnetic moments 1.20 Am\(^2\) and 1.00 Am\(^2\) respectively. They are kept on a horizontal table parallel to each other with their north poles pointing towards south. They have a common magnetic equator and are separated by a distance of 20.0 cm. The value of the resultant horizontal magnetic induction at the mid-point O of the line joining their centres is (Horizontal components of Earth's magnetic induction is \(3.6 \times 10^{-5}\) Wb m\(^{-2}\))
-
-(NSEP 2000-2001)
-
-(a) \(3.60 \times 10^{-5}\) Wb m\(^{-2}\)  
-(b) \(3.5 \times 10^{-5}\) Wb m\(^{-2}\)  
-(c) \(2.56 \times 10^{-4}\) Wb m\(^{-2}\)  
-(d) \(2.2 \times 10^{-4}\) Wb m\(^{-2}\)  
-
-13. The vertical component of Earth's magnetic field at a place is equal to the horizontal component. What is the value of angle of dip at this place?  
-(a) \(30^\circ\)  
-(b) \(45^\circ\)  
-(c) \(60^\circ\)  
-(d) \(90^\circ\)  
-
-14. A flat dielectric disc of radius \(R\) carries an excess charge on its surface. The surface charge density is \(\sigma\). The disc rotates about an axis perpendicular to its plane passing through the centre with angular velocity \(\omega\). Find the magnitude of the torque on the disc if it is placed in a uniform magnetic field whose strength is \(B\) which is directed perpendicular to the axis of rotation  
-
-(a) \(\frac{1}{4} \sigma \omega \pi BR\)  
-(b) \(\frac{1}{2} \sigma \omega \pi BR^2\)[file name]: image.png
-(c) \(\frac{1}{4} \sigma \omega \pi BR^3\)  
-(d) \(\frac{1}{4} \sigma \omega \pi BR^4\)
-
-15. The potential energy of magnetic dipole whose dipole moment is  
-\(\vec{p}_m = (-0.5i + 0.4j) \, \text{Am}^2\)
-kept in uniform magnetic field  
-\(\vec{B} = 0.2 \, \text{iT}\)
-
-(a) \(-0.1 \, \text{J}\)  
-(b) \(-0.8 \, \text{J}\)  
-(c) \(0.1 \, \text{J}\)  
-(d) \(0.8 \, \text{J}\)
 
 # II Short answer questions:
 

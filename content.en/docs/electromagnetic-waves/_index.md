@@ -1,80 +1,82 @@
 ---
-title: 'Electromagnetic Waves'
+title: "Electromagnetic Waves"
 categories:
-    - electromagnetic-waves
+  - electromagnetic-waves
 weight: 5
-summary: "This unit explains the nature and production of electromagnetic waves, describing how oscillating electric and magnetic fields propagate through space. It covers the properties of electromagnetic waves, their spectrum ranging from radio waves to gamma rays, and their various applications in science and technology."
+tags:
+  - quarterly
+summary: "Covers displacement current, Maxwell's correction to Ampere's circuital law and Maxwell's equations, Hertz's experiment, production and properties of electromagnetic waves, the electromagnetic spectrum from radio waves to gamma rays, and emission, absorption, and Fraunhofer spectra."
 references:
-    videos:
-      - custom:
-          title: "Introduction to Electromagnetic waves"
-          desc: "Coulomb's law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc177480-c02b-11ee-af2f-fdcbaaad2904.mp4"
-      - custom:
-          title: "Maxwell's Equation in Integral Form"
-          desc: "Coulomb's law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/763fa390-c4de-11ee-9594-2d889fff859d.mp4"
-      - custom:
-          title: "Displacement current and Maxwell's correction to Ampere's circuital law (5.1.1)"
-          desc: "1. Gauss Law, 2. Faradey's law of Electromagnetic Induction, 3. Ampere Circuit Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51e347e0-cf69-11ef-bbc0-a9743456f3b0.mp4"
-      - custom:
-          title: "Production of electromagnetic waves - Hertz experiment"
-          desc: "1. Gauss Law, 2. Faradey's law of Electromagnetic Induction, 3. Ampere Circuit Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0a57590-5330-11f0-831a-cdebd11144cb.mp4"
-      - custom:
-          title: "Sources of Electromagnetic Waves"
-          desc: "1. Gauss Law, 2. Faradey's law of Electromagnetic Induction, 3. Ampere Circuit Law"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1a883de0-8ac9-11ee-8273-fd270c4bddab.mp4"
-    links:
-        - "[PhET: Radio Waves & Electromagnetic Fields](https://phet.colorado.edu/en/simulations/radio-waves)"
-        - "[PhET: Microwaves](https://phet.colorado.edu/en/simulation/microwaves)"
-        - "[PhET: Waves Intro](https://phet.colorado.edu/en/simulation/waves-intro)"
-        - "[oPhysics: Electromagnetic Wave Visualization](https://ophysics.com/em.html)"
-        - "[Falstad Electromagnetic Wave Simulator](https://www.falstad.com/emwave1/)"
-        - "[Desmos: Electromagnetic Waves & Polarization](https://www.desmos.com/calculator/rbk2fiyzoe)"
-    books:
-      - b1:
-          title: "Concepts of Physics – Volume 2"
-          authors:
-              - "H. C. Verma"
-          publisher: "Bharati Bhawan"
-          url: "https://www.amazon.in/s?k=Concepts+of+Physics+Volume+2+H+C+Verma"
-
-      - b2:
-          title: "Fundamentals of Physics"
-          authors:
-              - "David Halliday"
-              - "Robert Resnick"
-              - "Jearl Walker"
-          publisher: "Wiley"
-          edition: "10th Edition"
-          url: "https://www.amazon.in/s?k=Fundamentals+of+Physics+Halliday+Resnick+Walker+10th+Edition"
-
-      - b3:
-          title: "Physics for Scientists and Engineers with Modern Physics"
-          authors:
-              - "Raymond A. Serway"
-              - "John W. Jewett"
-          publisher: "Brooks/Cole"
-          edition: "8th Edition"
-          url: "https://www.amazon.in/s?k=Physics+for+Scientists+and+Engineers+with+Modern+Physics+Serway+Jewett+8th+Edition"
-
-      - b4:
-          title: "Introduction to Electrodynamics"
-          authors:
-              - "David J. Griffiths"
-          publisher: "Pearson"
-          url: "https://www.amazon.in/s?k=Introduction+to+Electrodynamics+David+J+Griffiths"
-
-      - b5:
-          title: "Physics for Scientists and Engineers with Modern Physics"
-          authors:
-              - "Paul A. Tipler"
-              - "Gene Mosca"
-          publisher: "W. H. Freeman and Company"
-          edition: "6th Edition"
-          url: "https://www.amazon.in/s?k=Physics+for+Scientists+and+Engineers+with+Modern+Physics+Tipler+Mosca+6th+Edition"
+  videos:
+    - custom:
+        title: "Introduction to Electromagnetic waves"
+        desc: "Coulomb's law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc177480-c02b-11ee-af2f-fdcbaaad2904.mp4"
+    - custom:
+        title: "Maxwell's Equation in Integral Form"
+        desc: "Coulomb's law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/763fa390-c4de-11ee-9594-2d889fff859d.mp4"
+    - custom:
+        title: "Displacement current and Maxwell's correction to Ampere's circuital law (5.1.1)"
+        desc: "1. Gauss Law, 2. Faradey's law of Electromagnetic Induction, 3. Ampere Circuit Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51e347e0-cf69-11ef-bbc0-a9743456f3b0.mp4"
+    - custom:
+        title: "Production of electromagnetic waves - Hertz experiment"
+        desc: "1. Gauss Law, 2. Faradey's law of Electromagnetic Induction, 3. Ampere Circuit Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0a57590-5330-11f0-831a-cdebd11144cb.mp4"
+    - custom:
+        title: "Sources of Electromagnetic Waves"
+        desc: "1. Gauss Law, 2. Faradey's law of Electromagnetic Induction, 3. Ampere Circuit Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1a883de0-8ac9-11ee-8273-fd270c4bddab.mp4"
+    - youtube: t-W6_fn_1bI
+    - youtube: K40lNL3KsJ4
+    - youtube: Je_f4RimfKI
+    - youtube: pj_ya0e20vE
+  links:
+    - "[PhET: Radio Waves & Electromagnetic Fields](https://phet.colorado.edu/en/simulations/radio-waves)"
+    - "[PhET: Microwaves](https://phet.colorado.edu/en/simulation/microwaves)"
+    - "[PhET: Waves Intro](https://phet.colorado.edu/en/simulation/waves-intro)"
+    - "[oPhysics: Electromagnetic Wave Visualization](https://ophysics.com/em.html)"
+    - "[Falstad Electromagnetic Wave Simulator](https://www.falstad.com/emwave1/)"
+    - "[Desmos: Electromagnetic Waves & Polarization](https://www.desmos.com/calculator/rbk2fiyzoe)"
+  books:
+    - b1:
+        title: "Concepts of Physics – Volume 2"
+        authors:
+          - "H. C. Verma"
+        publisher: "Bharati Bhawan"
+        url: "https://www.amazon.in/s?k=Concepts+of+Physics+Volume+2+H+C+Verma"
+    - b2:
+        title: "Fundamentals of Physics"
+        authors:
+          - "David Halliday"
+          - "Robert Resnick"
+          - "Jearl Walker"
+        publisher: "Wiley"
+        edition: "10th Edition"
+        url: "https://www.amazon.in/s?k=Fundamentals+of+Physics+Halliday+Resnick+Walker+10th+Edition"
+    - b3:
+        title: "Physics for Scientists and Engineers with Modern Physics"
+        authors:
+          - "Raymond A. Serway"
+          - "John W. Jewett"
+        publisher: "Brooks/Cole"
+        edition: "8th Edition"
+        url: "https://www.amazon.in/s?k=Physics+for+Scientists+and+Engineers+with+Modern+Physics+Serway+Jewett+8th+Edition"
+    - b4:
+        title: "Introduction to Electrodynamics"
+        authors:
+          - "David J. Griffiths"
+        publisher: "Pearson"
+        url: "https://www.amazon.in/s?k=Introduction+to+Electrodynamics+David+J+Griffiths"
+    - b5:
+        title: "Physics for Scientists and Engineers with Modern Physics"
+        authors:
+          - "Paul A. Tipler"
+          - "Gene Mosca"
+        publisher: "W. H. Freeman and Company"
+        edition: "6th Edition"
+        url: "https://www.amazon.in/s?k=Physics+for+Scientists+and+Engineers+with+Modern+Physics+Tipler+Mosca+6th+Edition"
 ---
 
 >"One scientific epoch ended and another began with James Clerk Maxwell" - Albert Einstein

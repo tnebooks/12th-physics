@@ -1,94 +1,116 @@
 ---
-title: 'மின்னோட்டவியல்(Current Electricity)'
-references:
-    videos:
-      - custom:
-          title: "இழுப்பு திசைவேகம்"
-          desc: "இழுப்பு திசைவேகம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/19f73260-021a-11ee-b1d2-c7d70c8947a0.mp4"
-      - custom:
-          title: "மின்னோட்டம் மற்றும் இழுப்பு திசைவேகம் தொடர்பு"
-          desc: "மின்னோட்டம் மற்றும் இழுப்பு திசைவேகம் தொடர்பு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9e180700-c99c-11ee-9f1a-6f873704f80c.mp4"
-      - custom:
-          title: "ஓம் விதி "
-          desc: "ஓம் விதி"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/795450e0-0712-11f0-b632-cf6d7a33513e.mp4"
-      - custom:
-          title: "மின் தடை"
-          desc: "மின் தடை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b8940b00-0957-11f0-90c2-6d8c40fb8077.mp4"
-      - custom:
-          title: "மின்தடை எண்"
-          desc: "மின்தடை எண்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13787bd0-0aef-11f0-9169-45af676abf7d.mp4"
-      - custom:
-          title: "எளிய மின்சுற்று"
-          desc: "எளிய மின்சுற்று"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8b613560-0afe-11f0-9509-b12251bae811.mp4"
-      - custom:
-          title: "மின்திறன்"
-          desc: "மின்திறன்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b66763b0-0fbd-11f0-8f07-0d086e5dada2.mp4"
-      - custom:
-          title: "மின் சுற்றுகளில் மின்திறன்"
-          desc: "மின் சுற்றுகளில் மின்திறன்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/93145dc0-1475-11f0-872e-e3a39c353261.mp4"
-      - custom:
-          title: "மின் ஆற்றலும் அதன் நடைமுறை அலகும்"
-          desc: "மின் ஆற்றலும் அதன் நடைமுறை அலகும்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2f070ba0-1477-11f0-872e-e3a39c353261.mp4"
-      - custom:
-          title: "எளிய மின்கலன்"
-          desc: "எளிய மின்கலன்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58dc2d60-dcc4-11ef-81bb-9fa308d0f35c.mp4"
-      - custom:
-          title: "அகமின்தடை"
-          desc: "அகமின்தடை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/948dc890-21c1-11f0-b7dd-8110d2e2a1c4.mp4"
-      - custom:
-          title: "மின்கலன்கள் தொடரிணைப்பு"
-          desc: "மின்கலன்கள் தொடரிணைப்பு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/378131d0-11e9-11ee-943c-1d578c1cd9d9.mp4"
-      - custom:
-          title: "பக்க இணைப்பில் மின்கலன்கள்"
-          desc: "பக்க இணைப்பில் மின்கலன்கள்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/57dbbf30-21e2-11f0-93d2-918d6ef9fd69.mp4"
-      - custom:
-          title: "கிர்க்காஃப் முதல் விதி"
-          desc: "கிர்க்காஃப் முதல் விதி"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/786ec230-f983-11ed-8ddb-899932d0ef8a.mp4"
-      - custom:
-          title: "வீட்ஸ்டோன் சமணச்சுற்று"
-          desc: "வீட்ஸ்டோன் சமணச்சுற்று"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61ff41c0-d310-11ee-a5eb-c5116e2cd103.mp4"
-      - custom:
-          title: "மீட்டர் சமனச்சுற்று அமைப்பு"
-          desc: "மீட்டர் சமனச்சுற்று அமைப்பு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d07fa700-ecd5-11ee-bd9e-4598c9521df8.mp4"
-      - custom:
-          title: "மின்னழுத்தமானி தத்துவம்"
-          desc: "மின்னழுத்தமானி தத்துவம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8f66110-f268-11ee-ab91-4b0497fd293f.mp4"
-      - custom:
-          title: "ஜூல் வெப்ப விளைவு"
-          desc: "ஜூல் வெப்ப விளைவு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/05dfdaf0-383a-11ef-b5c5-43376ff9c723.mp4"
-      - custom:
-          title: "வெப்ப மின் விளைவு"
-          desc: "வெப்ப மின் விளைவு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cfe74b90-4b30-11ef-8451-25c961e86150.mp4"
-    links:
-        - "[சுற்றமைப்பு அமைப்பு கருவி: நேர்மின்னோட்டம்](https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html) — Building DC circuits with resistors, batteries, ammeters, and voltmeters."
-        - "[நேர்மின்னோட்ட மெய்நிகர் ஆய்வகம்](https://phet.colorado.edu/sims/html/circuit-construction-kit-dc-virtual-lab/latest/circuit-construction-kit-dc-virtual-lab_all.html) — Virtual laboratory for non-ideal DC circuits and internal resistance analysis."
-        - "[ஓம் விதி](https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_all.html) — Visualizing the direct relationship between voltage, current, and resistance."
-        - "[கம்பியில் மின்தடை](https://phet.colorado.edu/sims/html/resistance-in-a-wire/latest/resistance-in-a-wire_all.html) — Exploring how resistivity, wire length, and cross-sectional area affect resistance."
-        - "[மின்கலம்-மின்தடை சுற்று](https://phet.colorado.edu/sims/html/battery-resistor-circuit/latest/battery-resistor-circuit_all.html) — Study of electron drift velocity, current flow, and thermal dissipation in resistors."
-        - "[மின்கல மின்னழுத்தம்](https://phet.colorado.edu/sims/html/battery-voltage/latest/battery-voltage_all.html) — Analysis of chemical energy conversion and potential difference creation in a cell."
+title: "மின்னோட்டவியல்(Current Electricity)"
 categories:
-    - current-electricity
+  - current-electricity
 weight: 2
-summary: "இந்த அலகு மின்கடத்திகளில் மின்சாரம் எப்படி நடந்து கொள்கிறது என்பதை விளக்குகிறது. இதில் மின்துகள்களின் ஓட்டம், Ohm’s law மற்றும் எதிர்ப்பு போன்ற கோட்பாடுகள் அடங்கும். மேலும், எதிர்ப்பிகளின் வகைகள், அவற்றின் இணைப்புகள், மற்றும் Kirchhoff’s laws மற்றும் Wheatstone bridge போன்ற முக்கிய மின்சுற்று விதிகளும் இதில் விவரிக்கப்படுகின்றன."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "மின்னோட்டம், இழுப்புத் திசைவேகம், ஓம் விதி, மின்தடை எண் மற்றும் மின்தடையாக்கி இணைப்புகள், மின்னாற்றல் மற்றும் மின்திறன், மின்கலன்கள், கிர்காஃப் விதிகள், வீட்ஸ்டோன் சமனச்சுற்று, மீட்டர் சமனச்சுற்று, மின்னழுத்தமானி, ஜூல் வெப்ப விளைவு மற்றும் வெப்ப மின்விளைவுகள் (சீபெக், பெல்டியர், தாம்சன்) ஆகியவற்றை உள்ளடக்கியது."
+references:
+  videos:
+    - custom:
+        title: "இழுப்பு திசைவேகம்"
+        desc: "இழுப்பு திசைவேகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/19f73260-021a-11ee-b1d2-c7d70c8947a0.mp4"
+    - custom:
+        title: "மின்னோட்டம் மற்றும் இழுப்பு திசைவேகம் தொடர்பு"
+        desc: "மின்னோட்டம் மற்றும் இழுப்பு திசைவேகம் தொடர்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9e180700-c99c-11ee-9f1a-6f873704f80c.mp4"
+    - custom:
+        title: "ஓம் விதி "
+        desc: "ஓம் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/795450e0-0712-11f0-b632-cf6d7a33513e.mp4"
+    - custom:
+        title: "மின் தடை"
+        desc: "மின் தடை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b8940b00-0957-11f0-90c2-6d8c40fb8077.mp4"
+    - custom:
+        title: "மின்தடை எண்"
+        desc: "மின்தடை எண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13787bd0-0aef-11f0-9169-45af676abf7d.mp4"
+    - custom:
+        title: "எளிய மின்சுற்று"
+        desc: "எளிய மின்சுற்று"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8b613560-0afe-11f0-9509-b12251bae811.mp4"
+    - custom:
+        title: "மின்திறன்"
+        desc: "மின்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b66763b0-0fbd-11f0-8f07-0d086e5dada2.mp4"
+    - custom:
+        title: "மின் சுற்றுகளில் மின்திறன்"
+        desc: "மின் சுற்றுகளில் மின்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/93145dc0-1475-11f0-872e-e3a39c353261.mp4"
+    - custom:
+        title: "மின் ஆற்றலும் அதன் நடைமுறை அலகும்"
+        desc: "மின் ஆற்றலும் அதன் நடைமுறை அலகும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2f070ba0-1477-11f0-872e-e3a39c353261.mp4"
+    - custom:
+        title: "எளிய மின்கலன்"
+        desc: "எளிய மின்கலன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58dc2d60-dcc4-11ef-81bb-9fa308d0f35c.mp4"
+    - custom:
+        title: "அகமின்தடை"
+        desc: "அகமின்தடை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/948dc890-21c1-11f0-b7dd-8110d2e2a1c4.mp4"
+    - custom:
+        title: "மின்கலன்கள் தொடரிணைப்பு"
+        desc: "மின்கலன்கள் தொடரிணைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/378131d0-11e9-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "பக்க இணைப்பில் மின்கலன்கள்"
+        desc: "பக்க இணைப்பில் மின்கலன்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/57dbbf30-21e2-11f0-93d2-918d6ef9fd69.mp4"
+    - custom:
+        title: "கிர்க்காஃப் முதல் விதி"
+        desc: "கிர்க்காஃப் முதல் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/786ec230-f983-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "வீட்ஸ்டோன் சமணச்சுற்று"
+        desc: "வீட்ஸ்டோன் சமணச்சுற்று"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61ff41c0-d310-11ee-a5eb-c5116e2cd103.mp4"
+    - custom:
+        title: "மீட்டர் சமனச்சுற்று அமைப்பு"
+        desc: "மீட்டர் சமனச்சுற்று அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d07fa700-ecd5-11ee-bd9e-4598c9521df8.mp4"
+    - custom:
+        title: "மின்னழுத்தமானி தத்துவம்"
+        desc: "மின்னழுத்தமானி தத்துவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8f66110-f268-11ee-ab91-4b0497fd293f.mp4"
+    - custom:
+        title: "ஜூல் வெப்ப விளைவு"
+        desc: "ஜூல் வெப்ப விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/05dfdaf0-383a-11ef-b5c5-43376ff9c723.mp4"
+    - custom:
+        title: "வெப்ப மின் விளைவு"
+        desc: "வெப்ப மின் விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cfe74b90-4b30-11ef-8451-25c961e86150.mp4"
+    - youtube: 27AzHe5Qpj4
+    - youtube: 2Zu3ppq3n8I
+    - youtube: -gcBVaCIKhE
+    - youtube: ZkQIIvhuV-s
+  links:
+    - "[சுற்றமைப்பு அமைப்பு கருவி: நேர்மின்னோட்டம்](https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html) — Building DC circuits with resistors, batteries, ammeters, and voltmeters."
+    - "[நேர்மின்னோட்ட மெய்நிகர் ஆய்வகம்](https://phet.colorado.edu/sims/html/circuit-construction-kit-dc-virtual-lab/latest/circuit-construction-kit-dc-virtual-lab_all.html) — Virtual laboratory for non-ideal DC circuits and internal resistance analysis."
+    - "[ஓம் விதி](https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_all.html) — Visualizing the direct relationship between voltage, current, and resistance."
+    - "[கம்பியில் மின்தடை](https://phet.colorado.edu/sims/html/resistance-in-a-wire/latest/resistance-in-a-wire_all.html) — Exploring how resistivity, wire length, and cross-sectional area affect resistance."
+    - "[மின்கலம்-மின்தடை சுற்று](https://phet.colorado.edu/sims/html/battery-resistor-circuit/latest/battery-resistor-circuit_all.html) — Study of electron drift velocity, current flow, and thermal dissipation in resistors."
+    - "[மின்கல மின்னழுத்தம்](https://phet.colorado.edu/sims/html/battery-voltage/latest/battery-voltage_all.html) — Analysis of chemical energy conversion and potential difference creation in a cell."
+  books:
+    - b1:
+        title: "University Physics Volume 2 — Chapters 9–10: Current, Resistance, and Direct-Current Circuits"
+        authors:
+          - "Samuel J. Ling"
+          - "Jeff Sanny"
+          - "William Moebs"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/university-physics-volume-2/pages/9-introduction"
+    - b2:
+        title: "Concepts of Physics – Volume 2"
+        authors:
+          - "H. C. Verma"
+        publisher: "Bharati Bhawan"
+        url: "https://www.amazon.in/s?k=Concepts+of+Physics+Volume+2+H+C+Verma"
 ---
 
 

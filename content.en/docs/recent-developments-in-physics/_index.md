@@ -1,18 +1,37 @@
 ---
-title: 'Recent Developments in Physics'
-references:
-    links:
-        - "[Quantum Tunneling](https://phet.colorado.edu/sims/html/quantum-tunneling/latest/quantum-tunneling_all.html) — Quantum wave packet penetration and tunneling relevant to nanotechnology."
-        - "[Optical Tweezers](https://phet.colorado.edu/sims/html/optical-tweezers/latest/optical-tweezers_all.html) — Application of laser radiation pressure in nanosciences and biophysics."
-        - "[Simplified MRI](https://phet.colorado.edu/sims/html/mri/latest/mri_all.html) — Application of nuclear magnetic resonance principles in medical imaging."
-        - "[Gravity and Orbits](https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html) — Gravitational dynamics and orbital mechanics for satellite applications."
-        - "[My Solar System](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html) — Multi-body orbital mechanics and astrophysics simulation."
-        - "[States of Matter: Basics](https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html) — Microscopic phase transitions and thermal state changes in modern materials."
-
+title: "Recent Developments in Physics"
 categories:
-    - recent-developments-in-physics
+  - recent-developments-in-physics
 weight: 11
-summary: "This unit highlights the importance of physics in the development of science, engineering, and technology. It emphasizes the role of physics as a foundation for modern fields like nanotechnology, robotics, and medical applications."
+summary: "Covers physics as the foundation of science and technology, nanoscience and nanotechnology (nanoparticles, synthesis, applications, and potential hazards), robotics (components, types, materials, and applications), physics in medical diagnosis and therapy (X-ray, ultrasound, CT, MRI), particle physics, and cosmology."
+references:
+  videos:
+    - youtube: IkYimZBzguw
+    - youtube: uNfUAJBuZ0s
+    - youtube: 1CGzk-nV06g
+    - youtube: XYcw8nV_GTs
+  links:
+    - "[Quantum Tunneling](https://phet.colorado.edu/sims/html/quantum-tunneling/latest/quantum-tunneling_all.html) — Quantum wave packet penetration and tunneling relevant to nanotechnology."
+    - "[Optical Tweezers](https://phet.colorado.edu/sims/html/optical-tweezers/latest/optical-tweezers_all.html) — Application of laser radiation pressure in nanosciences and biophysics."
+    - "[Simplified MRI](https://phet.colorado.edu/sims/html/mri/latest/mri_all.html) — Application of nuclear magnetic resonance principles in medical imaging."
+    - "[Gravity and Orbits](https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_all.html) — Gravitational dynamics and orbital mechanics for satellite applications."
+    - "[My Solar System](https://phet.colorado.edu/sims/html/my-solar-system/latest/my-solar-system_all.html) — Multi-body orbital mechanics and astrophysics simulation."
+    - "[States of Matter: Basics](https://phet.colorado.edu/sims/html/states-of-matter-basics/latest/states-of-matter-basics_all.html) — Microscopic phase transitions and thermal state changes in modern materials."
+  books:
+    - b1:
+        title: "University Physics Volume 3 — Chapters 9 & 11: Condensed Matter, Particle Physics, and Cosmology"
+        authors:
+          - "Samuel J. Ling"
+          - "Jeff Sanny"
+          - "William Moebs"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/university-physics-volume-3/pages/11-introduction"
+    - b2:
+        title: "Nano: The Essentials — Understanding Nanoscience and Nanotechnology"
+        authors:
+          - "T. Pradeep"
+        publisher: "McGraw Hill Education"
+        url: "https://www.amazon.in/s?k=Nano+The+Essentials+T+Pradeep"
 ---
 
 

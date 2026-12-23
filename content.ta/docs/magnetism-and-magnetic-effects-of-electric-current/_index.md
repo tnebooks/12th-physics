@@ -1,152 +1,175 @@
 ---
-title: 'காந்தவியல் மற்றும் மின்னோட்டத்தின் காந்த விளைவுகள்(Magnetism And Magnetic Effects Of Electric Current)'
-
-references:
-    videos:
-      - custom:
-          title: "காந்தப்புலம்"
-          desc: "காந்தப்புலம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad46a440-1ccf-11ee-84ac-5b02b7a4eb76.mp4"
-      - custom:
-          title: "படிக குறைபாடுகள்"
-          desc: "படிக குறைபாடுகள்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e972a4c0-4791-11f0-b7fd-f7f2f58390cb.mp4"
-      - custom:
-          title: "காந்த இருமுனையின் (சட்டகாந்தம்) அச்சுக்கோட்டில் உள்ள ஒரு புள்ளியில் காந்தப்புலம"
-          desc: "காந்த இருமுனையின் (சட்டகாந்தம்) அச்சுக்கோட்டில் உள்ள ஒரு புள்ளியில் காந்தப்புலம"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d575f400-2431-11f0-ad75-d300bc115658.mp4"
-      - custom:
-          title: "படிக குறைபாடுகள்"
-          desc: "படிக குறைபாடுகள்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a02fd740-25ba-11f0-ad05-ebf5f0d59dde.mp4"
-      - custom:
-          title: "சீரான காந்தப்புலத்தில் உள்ள சட்டகாந்தத்தின் மீது செயல்படும் திருப்புவிசை"
-          desc: "சீரான காந்தப்புலத்தில் உள்ள சட்டகாந்தத்தின் மீது செயல்படும் திருப்புவிசை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab0d4c50-2bf6-11f0-90aa-b50b1f6ee8e0.mp4"
-      - custom:
-          title: "வினைவேக மாற்றியினைப் பயன்படுத்துவதன் விளைவு"
-          desc: "வினைவேக மாற்றியினைப் பயன்படுத்துவதன் விளைவு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e59d800-2bf8-11f0-90aa-b50b1f6ee8e0.mp4"
-      - custom:
-          title: "காந்தமாக்குப் புலம், காந்தமாகும் செறிவு"
-          desc: "காந்தமாக்குப் புலம், காந்தமாகும் செறிவு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc9d2a20-4087-11f0-ba16-1f8e3b640c6c.mp4"
-      - custom:
-          title: "டயா காந்தப்பொருட்கள் ,டயா காந்தப்பொருட்களின் பண்புகள"
-          desc: "டயா காந்தப்பொருட்கள் ,டயா காந்தப்பொருட்களின் பண்புகள"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/781ea900-58a8-11ef-8ba7-3f3278a9b969.mp4"
-      - custom:
-          title: "தெவிட்டிய காந்தமாதல்,காந்தத்தேக்குதிறன்,காந்தநீக்குத்திறன்"
-          desc: "தெவிட்டிய காந்தமாதல்,காந்தத்தேக்குதிறன்,காந்தநீக்குத்திறன்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35da5b50-4e69-11ef-861e-25bf423ac6e7.mp4"
-      - custom:
-          title: "மின் னோட்ட ம் பாயும் நேரானகடத்திச் சுற்றி உருவாகும் காந்தப்புலம்"
-          desc: "மின் னோட்ட ம் பாயும் நேரானகடத்திச் சுற்றி உருவாகும் காந்தப்புலம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4956a030-1bf7-11ee-9871-b58d5cf4be07.mp4"
-      - custom:
-          title: "வலதுகை பெருவிரல் விதி"
-          desc: "வலதுகை பெருவிரல் விதி"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b3727c0-f0c1-11ed-87e2-e13a4750c2bf.mp4"
-      - custom:
-          title: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
-          desc: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d4f0350-2d69-11ef-a4c6-070d835891a0.mp4"
-      - custom:
-          title: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
-          desc: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ffb72f00-4830-11ef-bb60-35bcb6914b27.mp4"
-      - custom:
-          title: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
-          desc: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c10d81e0-4831-11ef-bf07-b59825244ed4.mp4"
-      - custom:
-          title: "மின்னோட்ட வளையம் காந்தஇருமுனையாக செயல்படல்"
-          desc: "மின்னோட்ட வளையம் காந்தஇருமுனையாக செயல்படல்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bb5f100-4e57-11ef-b6d7-af437be2df02.mp4"
-      - custom:
-          title: "சுற்றிவரும் எலக்ட்ரானின் காந்தஇருமுனைத் திருப்புத்திறன்"
-          desc: "சுற்றிவரும் எலக்ட்ரானின் காந்தஇருமுனைத் திருப்புத்திறன்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5971bf10-4e58-11ef-9211-0546f82752bd.mp4"
-      - custom:
-          title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5f7a8ee0-39eb-11ef-ae24-434f1459030b.mp4"
-      - custom:
-          title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d744040-3d0e-11ef-8629-e90c13c2209d.mp4"
-      - custom:
-          title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96abde00-4e54-11ef-aaa3-39d1bc3e9c84.mp4"
-      - custom:
-          title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58f1e810-4e55-11ef-9a66-a9204e94d6be.mp4"
-      - custom:
-          title: "ஆம்பியரின் விதியைப்பயன்படுத்தி மின்னோட்டம் பாயும்முடிவிலா நீளம் கொண்ட கம்பியினால்ஏற்படும் காந்தப்புலம்"
-          desc: "ஆம்பியரின் விதியைப்பயன்படுத்தி மின்னோட்டம் பாயும்முடிவிலா நீளம் கொண்ட கம்பியினால்ஏற்படும் காந்தப்புலம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31552200-3eaa-11ef-be6e-6d97a1fe3f4a.mp4"
-      - custom:
-          title: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்தப்புலம்"
-          desc: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்தப்புலம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40531058-f8a2-44d9-ad82-8cef7614a2ca.mp4"
-      - custom:
-          title: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்த  புலத்திற்கான கோவை"
-          desc: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்த  புலத்திற்கான கோவை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/842a2b06-a43f-4004-afd5-499825e9a773.mp4"
-      - custom:
-          title: "லாரன்ஸ் விசையின் முக்கிய அம்சங்கள் (காந்தப்புலத்தில் இயங்கும் மின்துகளொன்று உணரும் விசை)"
-          desc: "லாரன்ஸ் விசையின் முக்கிய அம்சங்கள் (காந்தப்புலத்தில் இயங்கும் மின்துகளொன்று உணரும் விசை)"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3f98c2b51a3d4c5d8d3d759c66587bfb.mp4"
-      - custom:
-          title: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்"
-          desc: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51047720-8773-11ee-89c0-2946326e90a8.mp4"
-      - custom:
-          title: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
-          desc: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c50363e0-9a7c-11ee-ba75-fbbf5498c6ca.mp4"
-      - custom:
-          title: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
-          desc: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d3b07be0-ae1c-11ee-82de-192381da433c.mp4"
-      - custom:
-          title: "காந்தப்புலத்தில் உள்ளமின்னோட்டம் பாயும் கடத்தியின் மீதுசெயல்படும் விசை"
-          desc: "காந்தப்புலத்தில் உள்ளமின்னோட்டம் பாயும் கடத்தியின் மீதுசெயல்படும் விசை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67983d70-4fda-11ef-8285-c149eb35e1a8.mp4"
-      - custom:
-          title: "நீண்ட இணையானமின்னோட்டம் பாயும் இருகடத்திகளுக்கிடையே ஏற்படும் விசை"
-          desc: "நீண்ட இணையானமின்னோட்டம் பாயும் இருகடத்திகளுக்கிடையே ஏற்படும் விசை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee232790-4c3e-11f0-acce-4bb5b0624263.mp4"
-      - custom:
-          title: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசை"
-          desc: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b49d12a0-39fc-11f0-987d-2535019e70ba.mp4"
-      - custom:
-          title: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசைக்கான கோவை"
-          desc: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசைக்கான கோவை"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/78c27920-39ff-11f0-987d-2535019e70ba.mp4"
-      - custom:
-          title: "கால்வனோமீட்டரை அம்மீட்டராக மாற்றுதல்"
-          desc: "கால்வனோமீட்டரை அம்மீட்டராக மாற்றுதல்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c18deb0-3f79-11f0-a7ba-87c7b27642a9.mp4"
-      - custom:
-          title: "கால்வனோ மீட்டரை வோல்ட்மீட்டராக மாற்றுதல்"
-          desc: "கால்வனோ மீட்டரை வோல்ட்மீட்டராக மாற்றுதல்"
-          url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7315b770-525b-11f0-8fb2-6d919ffbfcfc.mp4"
-    links:
-        - "[காந்தமும் திசைகாட்டியும்](https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass_all.html) — Visualizing magnetic dipole field lines and interactions with a magnetic needle."
-        - "[காந்தங்களும் மின்காந்தங்களும்](https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_all.html) — Studying magnetic fields generated by permanent bar magnets and current-carrying coils."
-        - "[ஃபாரடேயின் மின்காந்த ஆய்வகம்](https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html) — Comprehensive lab for magnetic field measurement and Lorentz force principles."
-        - "[ஃபாரடே விதி](https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_all.html) — Investigating magnetic flux changes and induced magnetic fields."
-        - "[மின்னியற்றி](https://phet.colorado.edu/sims/html/generator/latest/generator_all.html) — Modeling magnetic torque and rotational mechanics in magnetic fields."
-        - "[மின்னூட்டங்களும் புலங்களும்](https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html) — Understanding fundamental field sources and vector superpositions."
-
+title: "காந்தவியல் மற்றும் மின்னோட்டத்தின் காந்த விளைவுகள்(Magnetism And Magnetic Effects Of Electric Current)"
 categories:
-    - magnetism-and-magnetic-effects-of-electric-current
+  - magnetism-and-magnetic-effects-of-electric-current
 weight: 3
-summary: "இந்த அலகு காந்தவியல் பற்றிய அடிப்படை கருத்துகளை அறிமுகப்படுத்துகிறது. இது பூமியின் காந்தப்புலம், காந்த கூறுகள் மற்றும் காந்தங்களின் அடிப்படை பண்புகளுடன் தொடங்குகிறது. இதில் காந்த இருமுனை (magnetic dipole), அதன் மூலம் உருவாகும் காந்தப்புலம் மற்றும் Coulomb’s inverse square law of magnetism மற்றும் Biot–Savart law போன்ற விதிகளும் விளக்கப்படுகின்றன."
+tags:
+  - mid-term-1
+  - quarterly
+summary: "புவியின் காந்தப்புலம், காந்த இருமுனை, காந்தவியலின் கூலூம் எதிர் இருமடி விதி, காந்தப் பொருள்களின் வகைப்பாடு மற்றும் காந்தத் தயக்கம், ஒயர்ஸ்டெட் சோதனை, பயோ-சாவர்ட் விதி, ஆம்பியரின் சுற்று விதி, வரிச்சுருள், வட்ட வரிச்சுருள், லாரன்ஸ் விசை, சைக்ளோட்ரான், மின்னோட்டச் சுற்றின் திருப்புவிசை மற்றும் இயங்கு சுருள் கால்வனாமீட்டர் ஆகியவற்றை உள்ளடக்கியது."
+references:
+  videos:
+    - custom:
+        title: "காந்தப்புலம்"
+        desc: "காந்தப்புலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad46a440-1ccf-11ee-84ac-5b02b7a4eb76.mp4"
+    - custom:
+        title: "படிக குறைபாடுகள்"
+        desc: "படிக குறைபாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e972a4c0-4791-11f0-b7fd-f7f2f58390cb.mp4"
+    - custom:
+        title: "காந்த இருமுனையின் (சட்டகாந்தம்) அச்சுக்கோட்டில் உள்ள ஒரு புள்ளியில் காந்தப்புலம"
+        desc: "காந்த இருமுனையின் (சட்டகாந்தம்) அச்சுக்கோட்டில் உள்ள ஒரு புள்ளியில் காந்தப்புலம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d575f400-2431-11f0-ad75-d300bc115658.mp4"
+    - custom:
+        title: "படிக குறைபாடுகள்"
+        desc: "படிக குறைபாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a02fd740-25ba-11f0-ad05-ebf5f0d59dde.mp4"
+    - custom:
+        title: "சீரான காந்தப்புலத்தில் உள்ள சட்டகாந்தத்தின் மீது செயல்படும் திருப்புவிசை"
+        desc: "சீரான காந்தப்புலத்தில் உள்ள சட்டகாந்தத்தின் மீது செயல்படும் திருப்புவிசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab0d4c50-2bf6-11f0-90aa-b50b1f6ee8e0.mp4"
+    - custom:
+        title: "வினைவேக மாற்றியினைப் பயன்படுத்துவதன் விளைவு"
+        desc: "வினைவேக மாற்றியினைப் பயன்படுத்துவதன் விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e59d800-2bf8-11f0-90aa-b50b1f6ee8e0.mp4"
+    - custom:
+        title: "காந்தமாக்குப் புலம், காந்தமாகும் செறிவு"
+        desc: "காந்தமாக்குப் புலம், காந்தமாகும் செறிவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc9d2a20-4087-11f0-ba16-1f8e3b640c6c.mp4"
+    - custom:
+        title: "டயா காந்தப்பொருட்கள் ,டயா காந்தப்பொருட்களின் பண்புகள"
+        desc: "டயா காந்தப்பொருட்கள் ,டயா காந்தப்பொருட்களின் பண்புகள"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/781ea900-58a8-11ef-8ba7-3f3278a9b969.mp4"
+    - custom:
+        title: "தெவிட்டிய காந்தமாதல்,காந்தத்தேக்குதிறன்,காந்தநீக்குத்திறன்"
+        desc: "தெவிட்டிய காந்தமாதல்,காந்தத்தேக்குதிறன்,காந்தநீக்குத்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35da5b50-4e69-11ef-861e-25bf423ac6e7.mp4"
+    - custom:
+        title: "மின் னோட்ட ம் பாயும் நேரானகடத்திச் சுற்றி உருவாகும் காந்தப்புலம்"
+        desc: "மின் னோட்ட ம் பாயும் நேரானகடத்திச் சுற்றி உருவாகும் காந்தப்புலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4956a030-1bf7-11ee-9871-b58d5cf4be07.mp4"
+    - custom:
+        title: "வலதுகை பெருவிரல் விதி"
+        desc: "வலதுகை பெருவிரல் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b3727c0-f0c1-11ed-87e2-e13a4750c2bf.mp4"
+    - custom:
+        title: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
+        desc: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d4f0350-2d69-11ef-a4c6-070d835891a0.mp4"
+    - custom:
+        title: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
+        desc: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ffb72f00-4830-11ef-bb60-35bcb6914b27.mp4"
+    - custom:
+        title: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
+        desc: "பயட் – சாவர்ட் விதியின்வரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c10d81e0-4831-11ef-bf07-b59825244ed4.mp4"
+    - custom:
+        title: "மின்னோட்ட வளையம் காந்தஇருமுனையாக செயல்படல்"
+        desc: "மின்னோட்ட வளையம் காந்தஇருமுனையாக செயல்படல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bb5f100-4e57-11ef-b6d7-af437be2df02.mp4"
+    - custom:
+        title: "சுற்றிவரும் எலக்ட்ரானின் காந்தஇருமுனைத் திருப்புத்திறன்"
+        desc: "சுற்றிவரும் எலக்ட்ரானின் காந்தஇருமுனைத் திருப்புத்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5971bf10-4e58-11ef-9211-0546f82752bd.mp4"
+    - custom:
+        title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5f7a8ee0-39eb-11ef-ae24-434f1459030b.mp4"
+    - custom:
+        title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d744040-3d0e-11ef-8629-e90c13c2209d.mp4"
+    - custom:
+        title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96abde00-4e54-11ef-aaa3-39d1bc3e9c84.mp4"
+    - custom:
+        title: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        desc: "ஆம்பியரின் சுற்றுவிதிவரையறை மற்றும் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/58f1e810-4e55-11ef-9a66-a9204e94d6be.mp4"
+    - custom:
+        title: "ஆம்பியரின் விதியைப்பயன்படுத்தி மின்னோட்டம் பாயும்முடிவிலா நீளம் கொண்ட கம்பியினால்ஏற்படும் காந்தப்புலம்"
+        desc: "ஆம்பியரின் விதியைப்பயன்படுத்தி மின்னோட்டம் பாயும்முடிவிலா நீளம் கொண்ட கம்பியினால்ஏற்படும் காந்தப்புலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31552200-3eaa-11ef-be6e-6d97a1fe3f4a.mp4"
+    - custom:
+        title: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்தப்புலம்"
+        desc: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்தப்புலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40531058-f8a2-44d9-ad82-8cef7614a2ca.mp4"
+    - custom:
+        title: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்த  புலத்திற்கான கோவை"
+        desc: "மின் னோட்டம் பாயும் நீண்டவரிச்சுருளினால் ஏற்படும் காந்த  புலத்திற்கான கோவை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/842a2b06-a43f-4004-afd5-499825e9a773.mp4"
+    - custom:
+        title: "லாரன்ஸ் விசையின் முக்கிய அம்சங்கள் (காந்தப்புலத்தில் இயங்கும் மின்துகளொன்று உணரும் விசை)"
+        desc: "லாரன்ஸ் விசையின் முக்கிய அம்சங்கள் (காந்தப்புலத்தில் இயங்கும் மின்துகளொன்று உணரும் விசை)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3f98c2b51a3d4c5d8d3d759c66587bfb.mp4"
+    - custom:
+        title: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்"
+        desc: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51047720-8773-11ee-89c0-2946326e90a8.mp4"
+    - custom:
+        title: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
+        desc: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c50363e0-9a7c-11ee-ba75-fbbf5498c6ca.mp4"
+    - custom:
+        title: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
+        desc: "சீரான காந்தப்புலத்திலுள்ளமின்துகளின் இயக்கம்- கோண அதிர்வெண்நிற்கான சமன்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d3b07be0-ae1c-11ee-82de-192381da433c.mp4"
+    - custom:
+        title: "காந்தப்புலத்தில் உள்ளமின்னோட்டம் பாயும் கடத்தியின் மீதுசெயல்படும் விசை"
+        desc: "காந்தப்புலத்தில் உள்ளமின்னோட்டம் பாயும் கடத்தியின் மீதுசெயல்படும் விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67983d70-4fda-11ef-8285-c149eb35e1a8.mp4"
+    - custom:
+        title: "நீண்ட இணையானமின்னோட்டம் பாயும் இருகடத்திகளுக்கிடையே ஏற்படும் விசை"
+        desc: "நீண்ட இணையானமின்னோட்டம் பாயும் இருகடத்திகளுக்கிடையே ஏற்படும் விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee232790-4c3e-11f0-acce-4bb5b0624263.mp4"
+    - custom:
+        title: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசை"
+        desc: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b49d12a0-39fc-11f0-987d-2535019e70ba.mp4"
+    - custom:
+        title: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசைக்கான கோவை"
+        desc: "காந்தப்புலத்திலுள்ளமின்னோட்டச் சுற்றின் மீது செயல்படும்திருப்பு விசைக்கான கோவை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/78c27920-39ff-11f0-987d-2535019e70ba.mp4"
+    - custom:
+        title: "கால்வனோமீட்டரை அம்மீட்டராக மாற்றுதல்"
+        desc: "கால்வனோமீட்டரை அம்மீட்டராக மாற்றுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c18deb0-3f79-11f0-a7ba-87c7b27642a9.mp4"
+    - custom:
+        title: "கால்வனோ மீட்டரை வோல்ட்மீட்டராக மாற்றுதல்"
+        desc: "கால்வனோ மீட்டரை வோல்ட்மீட்டராக மாற்றுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7315b770-525b-11f0-8fb2-6d919ffbfcfc.mp4"
+    - youtube: I8X1EpH_VQY
+    - youtube: lLQQjwuqdeg
+    - youtube: 3WJV9lkViN4
+    - youtube: EZ4qUCY0Tg4
+  links:
+    - "[காந்தமும் திசைகாட்டியும்](https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass_all.html) — Visualizing magnetic dipole field lines and interactions with a magnetic needle."
+    - "[காந்தங்களும் மின்காந்தங்களும்](https://phet.colorado.edu/sims/html/magnets-and-electromagnets/latest/magnets-and-electromagnets_all.html) — Studying magnetic fields generated by permanent bar magnets and current-carrying coils."
+    - "[ஃபாரடேயின் மின்காந்த ஆய்வகம்](https://phet.colorado.edu/sims/html/faradays-electromagnetic-lab/latest/faradays-electromagnetic-lab_all.html) — Comprehensive lab for magnetic field measurement and Lorentz force principles."
+    - "[ஃபாரடே விதி](https://phet.colorado.edu/sims/html/faradays-law/latest/faradays-law_all.html) — Investigating magnetic flux changes and induced magnetic fields."
+    - "[மின்னியற்றி](https://phet.colorado.edu/sims/html/generator/latest/generator_all.html) — Modeling magnetic torque and rotational mechanics in magnetic fields."
+    - "[மின்னூட்டங்களும் புலங்களும்](https://phet.colorado.edu/sims/html/charges-and-fields/latest/charges-and-fields_all.html) — Understanding fundamental field sources and vector superpositions."
+  books:
+    - b1:
+        title: "University Physics Volume 2 — Chapters 11–12: Magnetic Forces, Fields, and Sources of Magnetic Fields"
+        authors:
+          - "Samuel J. Ling"
+          - "Jeff Sanny"
+          - "William Moebs"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/university-physics-volume-2/pages/11-introduction"
+    - b2:
+        title: "Fundamentals of Physics"
+        authors:
+          - "David Halliday"
+          - "Robert Resnick"
+          - "Jearl Walker"
+        publisher: "Wiley"
+        edition: "10th Edition"
+        url: "https://www.amazon.in/s?k=Fundamentals+of+Physics+Halliday+Resnick+Walker+10th+Edition"
 ---
 
 # 3. காந்தவியல் மற்றும் மின்னோட்டத்தின் காந்த விளைவுகள்
@@ -2421,114 +2444,7 @@ $$V_s = \frac{\theta}{V} = \frac{I_g R_g}{V} = \frac{1}{G}$$
 - வோல்ட் மீட்டராக மாற்ற, அதனுடன் உயர் மின்தடை $R$ ஒன்றை தொடராக இணைக்க வேண்டும்.
 - ஒரு நல்லியல்பு வோல்ட் மீட்டர் முடிவிலா மின்தடையைப் பெற்றிருக்கும்.
 
-# I சரியான விடையை தேர்ந்தெடுத்து எழுதுக
 
-1. பின்வரும் மின்னாட்டச் சுற்றின் மையம் O வில் உள்ள காந்தப்புலத்தின் மதிப்பு
-![](qns-1.png)
-(a) \(\frac{\mu_1 I}{4r} \otimes\)  
-(b) \(\frac{\mu_1 I}{4r} \odot\)  
-(c) \(\frac{\mu_1 I}{2r} \otimes\)  
-(d) \(\frac{\mu_1 I}{2r} \odot\)  
-
-2. சீரான மின்னாட்ட அடர்த்தி \(a\) கொண்ட மின்னாட்டப்பட்ட இணைத்து மின்னேகத்தின் அனைத்து கடுகளுக்கு நடுவே எவ்வாறான ஒன்று நேர்த்தோடுப் பாதையில் செல்கிறது. சீரான காந்தப்புலத்திற்கு \(B\) நடுவே இந்த அமைப்பு உள்ளபோது, எவ்வாறான கடுகளுக்கு எந்தத் தகவல்களும் நேரம்
-![](qns-2.png)
-   (a) \(\varepsilon_e \frac{eIB}{\sigma}\)  
-   (b) \(\varepsilon_e \frac{IB}{\sigma l}\)  
-   (c) \(\varepsilon_e \frac{IB}{e\sigma}\)  
-   (d) \(\varepsilon_e \frac{IB}{\sigma}\)  
-
-3. செங்குத்தாக செயல்படும் காந்தப்புலத்தில் \(B\) உள்ள, \(q\) மின்னாட்டும் \(m\) நிறையும் கொண்ட தகவல்களும் \(V\) மின்னாட்டுக் கேள்விக்கு முழுக்கப்படுகிறது. அத்தகைய மீது செயல்படும் விசையின் மதிப்பு என்ன?
-
-(a) \( \sqrt{\frac{2q^3 BV}{m}} \)
-(b) \( \sqrt{\frac{q^3 BV}{2m}} \)  
-(c) \( \sqrt{\frac{2q^3 BV}{m}} \)  
-(d) \( \sqrt{\frac{2q^3 BV}{m^3}} \)   
-
-4. 5 cm ஆரமும், 50 குறுகளும் கொண்ட வட்டவடிவக் கம்பிச்சுரளின் வழியே 3 ஆயிரம் மின்னாட்டம் பயங்கரும். அக்கம்பிச்சுரளின் காந்த இருமுணைத் திருப்பத்திற்கான மதிப்பு என்ன?
-
-(a) 1.0 A m\(^2\)  
-(b) 1.2 A m\(^2\)  
-(c) 0.5 A m\(^2\)  
-(d) 0.8 A m\(^2\)  
-
-5. மல்வியை காப்பிடப்பட்ட கம்பியினால் செய்யப்பட்ட சமத கருவி (plane spiral) ஒன்றின் சுற்றுகளின் எண்ணிக்கை \(N = 100\). நடுக்கமாக சுற்றப்பட்ட சுற்றுகளின் வழியே \(I = 8\) mA அளவு மின்னாட்டம் பயங்கரும். கம்பிச்சுரளின் உட்புற மற்றும் வெளிப்புற ஆரங்கள் முறையே \(a = 50\) mm மற்றும் \(b = 100\) mm எனில், குரளின் மையத்தில் ஏற்படும் காந்தத்துடன் மதிப்பு
-
-(a) 5 μT  
-(b) 7 μT  
-(c) 8 μT  
-(d) 10 μT  
-
-6. சமநிலையை மூன்று கம்பிகள் வளைக்கப்படும் சுற்றுகளாக மாற்றப்படுகின்றன. ஒன்று வட்ட வடிவில் மற்றொன்று அமை வட்ட வடிவில் மூன்றாவது சதுர வடிவில் உள்ளன. மூன்று சுற்றுகளின் வழியாகவும் ஒரு அளவு மின்னாட்டம் செலுத்தப்படும் சீரான காந்தப்புலம் ஒன்றில் வைக்கப்படுகின்றன. மூன்று சுற்றுகளின் எந்த வடிவமைப்பில் உள்ள சுற்று பெரும் திருப்பு விசையை உணரும்?
-
-(a) வட்ட வடிவம்  
-(b) அமைவட்ட வடிவம்  
-(c) சதுர வடிவம்  
-(d) இவை அமைத்தும்  
-
-7. \(N\) சுற்றுகளும் \(R\) ஆரமும் கொண்ட இரு கம்பிச்சுரளின் படத்தில் காட்டியுள்ளவாறு \(R\) தொலைவில் பாது அச்சில் அமைப்பு படி வைக்கப்படுகின்றன. கம்பிச்சுரளின் வழியே ஒரு திசையில் \(I\) மின்னாட்டம் பயன்படும் கம்பிச்சுரளின் நடுவே மிகச்சரியாக\(\frac{R}{2}\) தொலைவில் உள்ள P புள்ளியில் ஏற்படும் காந்தப்புலம்
-![](qns-7.png)
-(a) \( \frac{8N\mu I}{\sqrt{5R}} \) 
-(b) \( \frac{8N\mu I}{5^{3/2}R} \) 
-(c) \( \frac{8N\mu I}{5R} \)
-(d) \( \frac{4N\mu I}{\sqrt{5R}} \)
-
-8. I நீளமுள்ள கம்பி ஒன்றின் வழியே Y திசையில் I மின்னோட்டம் பாய்கிறது. இக்கம்பியை \( \vec{B} = \frac{\beta}{\sqrt{3}} (\hat{i} + \hat{j} + \hat{k})T \) என்ற காந்தப்புலத்தில் வைக்கும்போது, அக்கம்பியின் மீது செயல்படும் லாரன்ஸ் விசையின் எண்மதிப்பு 
-
-(a) \( \frac{\sqrt{2}}{3} \beta Il \)  
-(b) \( \frac{\sqrt{1}}{3} \beta Il \)  
-(c) \( \sqrt{2} \beta Il \)
-(d) \( \frac{\sqrt{1}}{2} \beta Il \) 
-
-9. I நீளமும் \( p_m \) திருப்புத்திறனும் கொண்ட சட்டகாந்தமொன்று படத்தில் காட்டியுள்ளவாறு வில் போன்று வளைக்கப்பட்டுள்ளது. சட்டகாந்தத்தின் புதிய காந்த இருமுனை திருப்புத்திறனின் மதிப்பு  
-![](qns-9.png)
-(NEET 2013)
-
-(a) \( p_m \)  
-(b) \( \frac{3}{\pi} p_m \)  
-(c) \( \frac{2}{\pi} p_m \)  
-(d) \( \frac{1}{2} p_m \)  
-
-10. \( q \) மின்னூட்டமும், \( m \) நிறையும் மற்றும் \( r \) ஆரமும் கொண்ட மின்கடத்தா வளையம் ஒன்று \( \omega \) என்ற சீரான கோண வேகத்தில் சுழற்றப்படுகிறது எனில், காந்தத்திருப்புத்திறனுக்கும் கோண உந்தத்திற்கும் உள்ள விகிதம் என்ன  
-
-(a) \( \frac{q}{m} \)  
-(b) \( \frac{2q}{m} \)  
-(c) \( \frac{q}{2m} \)  
-(d) \( \frac{q}{4m} \)  
-
-11. ஃபெரோ காந்தப்பொருள் ஒன்றின் B-H வளைகோடு பின்வரும் படத்தில் காட்டப்பட்டுள்ளது. இந்த ஃபெரோ காந்தப்பொருள் 1 cm க்கு 1000 சுற்றுகள் கொண்ட நீண்ட வரிச்சுரளின் உள்ளே வைக்கப்பட்டுள்ளது. ஃபெரோ காந்தப்பொருளை முழுமையாக காந்த நீக்க வேண்டுமெனில் வரிச்சுரள் வழியே எவ்வளவு மின்னோட்டத்தை செலுத்த வேண்டும்?
-![](qns-11.png)
-(a) 1.00 mA  
-(b) 1.25 mA  
-(c) 1.50 mA  
-(d) 1.75 mA
-
-12. இரண்டு குட்டையான சட்ட காந்தங்களின் காந்தத்திருப்பத்திறன்கள் முறையே 1.20 A m\(^2\) மற்றும் 1.00 A m\(^2\) ஆகும். இவை ஒன்றுக்கொன்று இணையாக உள்ளவாறு அவற்றின் வடமுனை, தென்திசையை நோக்கி இருக்கும்படி கிடைத்தள மேசை மீது வைக்கப்பட்டுள்ளன. இவ்விரு குட்டை காந்தங்களுக்கும் காந்த நடுவரை (Magnetic equator) பொதுவானதாகும். மேலும் அவை 20.0 cm தொலைவில் பிரித்து வைக்கப்பட்டுள்ளன. இவ்விரு காந்தமையங்களையும் இணைக்கும் கோட்டின் நடுப் புள்ளி O இல் ஏற்படும் நிகர காந்தப்புலத்தின் கிடைத்தள மதிப்பு என்ன? (புவிக் காந்தப்புலத்தின் கிடைத்தள மதிப்பு 3.6 × 10\(^{-5}\) Wb m\(^{-2}\))
-
-(NSEP 2000-2001)
-
-(a) 3.60 × 10\(^{-5}\) Wb m\(^{-2}\)  
-(b) 3.5 × 10\(^{-5}\) Wb m\(^{-2}\)  
-(c) 2.56 × 10\(^{-4}\) Wb m\(^{-2}\)  
-(d) 2.2 × 10\(^{-4}\) Wb m\(^{-2}\)  
-
-13. புவி காந்தப்புலத்தின் செங்குத்துக்கூறும், கிடைத்தளக்கூறும் சமமதிப்பைப் பெற்றுள்ள இடத்தின் சரிவுக் கோணத்தின் மதிப்பு?  
-(a) 30°  
-(b) 45°  
-(c) 60°  
-(d) 90°
-
-14. R ஆரமும், σ பரப்பு மின்னூட்ட அடர்த்தியும் கொண்ட மின்காப்புப் பெற்ற தட்டு அதன் பரப்பின் மீது அதிகப்படியான மின்னூட்டத்தைப் பெற்றுள்ளது. தட்டின் பரப்பிற்கு செங்குத்தாக உள்ள அச்சைப் பொறுத்து ω என்ற கோணத்திசைவேகத்துடன் இது சுற்றுகிறது. இத்தட்டின் அச்சுக்கு செங்குத்தான திசையில் செயல்படும் B வலிமை கொண்ட காந்தப்புலத்திற்கு நடுவே இத்தட்டின் மீது செயல்படும் திருப்புத்திறனின் எண்மதிப்பு என்ன?
-
-(a) \( \frac{1}{4} \sigma \omega \pi BR \)  
-(b) \( \frac{1}{4} \sigma \omega \pi BR^2 \)  
-(c) \( \frac{1}{4} \sigma \omega \pi BR^3 \)  
-(d) \( \frac{1}{4} \sigma \omega \pi BR^4 \)
-
-15. \( \vec{p}_{m} = (-0.5\hat{i} + 0.4\hat{j}) \, \text{Am}^2 \) என்ற மதிப்புடைய காந்த இருமுனையானது, \(\vec{B} = 0.2 \, \hat{i} \, \text{T} \) என்ற சீரான காந்தப்புலத்தில் வைக்கப்பட்டால் அதன் நிலையாற்றல் மதிப்பு  
-(a) \(-0.1 \, J\)  
-(b) \(-0.8 \, J\)  
-(c) \(0.1 \, J\)  
-(d) \(0.8 \, J\)
 
 # II சிறு வினாக்கள்:
 
